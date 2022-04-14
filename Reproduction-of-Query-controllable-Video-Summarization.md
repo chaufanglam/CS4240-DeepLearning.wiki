@@ -1,5 +1,3 @@
-# Reproduction of Query-controllable Video Summarization  
-
 Group 46 : 
 
 Bingxiang Zhong (5449014) B.Zhong@student.tudelt.nl
